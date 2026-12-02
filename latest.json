@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.02.8",
-  "url": "https://github.com/MODUMODUAI/modumodu-connect-release/releases/download/v2026.12.02.8/MODUMODU-CONNECT-update.zip",
+  "version": "2026.12.02.9",
+  "url": "https://github.com/MODUMODUAI/modumodu-connect-release/releases/download/v2026.12.02.9/MODUMODU-CONNECT-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/modumodu-connect-release/releases/latest/download/MODUMODU-CONNECT-update.zip"
   ],
-  "sha256": "b8b4f89d9227b41957448c97fb365a3cdcc5a53b79f3242d59d1a9ea9185323f",
+  "sha256": "95f4678bac53f63ba724dae6eabcc66c712869d6a39324afb76a04fc1c6988b5",
   "notes": "모두모두 커넥트를 더 좋게 고쳤습니다."
 }
